@@ -1,0 +1,15 @@
+{
+    "name": "elindroalfredo/crud_api",
+    "autoload": {
+        "psr-4": {
+            "Crud_api\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Eliandro Adérito dos Santos Alfredo",
+            "email": "eliandrosantosalfredo@gmail.com"
+        }
+    ],
+    "require": {}
+}
